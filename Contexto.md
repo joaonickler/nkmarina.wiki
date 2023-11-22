@@ -1,0 +1,1 @@
+O sistema será utilizado nas marinas para ter controle de agendamento e checklists de afarezes pendentes nas embarcações correspondentes aos solicitantes que agendaram uma saída, sendo assim o proprietário solicitará a saída na data especificada, e dentro de um prazo que antecede a data, o marinheiro responsável deverá fazer as manutenções solicitadas.
