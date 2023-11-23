@@ -7,16 +7,15 @@
 
 
 
-**Caso de uso**
-![Imagem2](https://github.com/joaonickler/nkmarina/assets/90014083/ea84e3e9-c274-4b79-ad06-6b1db61c4b2c)
-
-
-
 **Diagrama de classes**
 ![Imagem3](https://github.com/joaonickler/nkmarina/assets/90014083/78e213f8-7956-4cbf-963b-b6cb92a21dfb)
 
 
+**Diagrama Caso de Uso**
+![Imagem2](https://github.com/joaonickler/nkmarina/assets/90014083/ea84e3e9-c274-4b79-ad06-6b1db61c4b2c)
 
-**Diagrama macro**
+
+**Diagrama Processo Macro**
 ![Imagem4](https://github.com/joaonickler/nkmarina/assets/90014083/75c2b82b-9bc3-4491-86dc-eeb67721fe51)
+
 
