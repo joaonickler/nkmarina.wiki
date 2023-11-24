@@ -3,7 +3,8 @@
 
 
 **Diagrama Entidade Relacionamento**
-![image](https://github.com/joaonickler/nkmarina/assets/90014083/6fafda15-b3c4-4eb3-b36b-8213d200e969)
+![image](https://github.com/joaonickler/nkmarina/assets/90014083/a12de751-a65f-4678-a744-024aaa2345b5)
+
 
 
 
