@@ -1,10 +1,12 @@
-BackEnd: 
-       Java, Spring Boot, JPA, Rest API
-       Ide  -  Spring Tool Switch
-       PostMan
-Front End: 
-       Angular, TypeScript, Html, CSS e BootsTrap;
-       Ide: VSCode
 
-Banco de Dados:
+1. BackEnd: 
+       Ide  -  Spring Tool Switch       
+       Java, Spring Boot, JPA, Rest API       
+       PostMan
+
+2. Front End: 
+       Ide: VSCode
+       Angular :: TypeScript, Html, CSS e Material.Angular e BootsTrap;
+       
+3. Banco de Dados:
         PostgreeSQL
