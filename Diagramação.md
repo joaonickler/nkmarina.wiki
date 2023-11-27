@@ -4,7 +4,7 @@
 
 
 **Diagrama de classes**
-![Imagem3](https://github.com/joaonickler/nkmarina/assets/90014083/78e213f8-7956-4cbf-963b-b6cb92a21dfb)
+![image](https://github.com/joaonickler/nkmarina/assets/90014083/e615f5ec-51c7-4164-b205-faf6c54893f1)
 
 
 **Diagrama Caso de Uso**
