@@ -1,10 +1,9 @@
-Welcome to the nkmarina wiki!
-
 Escopo do projeto
 
-O sistema desenvolvido possibilita:
+* Manutenção dos dados do Cliente;  
 
-Login de usuário;
-Cadastro e controle de clientes;
-Controle de agendamentos;
-Controle de checklists;
+* Realização de Agenda de uma Embarcação do Cliente;
+
+* Realização de Check Liste dos Itens de uma Embarcação;
+
+* Autenticação de Usuários e Manutenção;
