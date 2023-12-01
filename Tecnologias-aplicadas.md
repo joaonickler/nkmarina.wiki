@@ -1,13 +1,3 @@
+![image](https://github.com/joaonickler/nkmarina/assets/90014083/47d3c038-29f4-4c38-9319-89ae8063eefe)
 
-1. BackEnd: 
-       Ide  -  Spring Tool Switch       
-       Java, Spring Boot, JPA, Rest API       
-       PostMan
-       Documentação da API ( Local ) Swagger
 
-2. Front End: 
-       Ide: VSCode
-       Angular :: TypeScript, Html, CSS e Material.Angular e BootsTrap;
-       
-3. Banco de Dados:
-        PostgreeSQL
